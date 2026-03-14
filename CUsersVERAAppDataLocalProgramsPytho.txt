@@ -1,0 +1,2 @@
+C:\Users\VERA\AppData\Local\Programs\Python\Python313\python.exe -m uvicorn бэкенд2:app --reload
+запуск сервера
